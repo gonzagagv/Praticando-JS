@@ -1,1 +1,3 @@
-Praticando Git e Git hub da aula do dia 17 do 3 
+Praticando Git e Git hub da aula do dia 17 / 3 
+
+Criando repositório 
